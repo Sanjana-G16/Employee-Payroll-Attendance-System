@@ -8,3 +8,7 @@ EMP006,Vikram Das,Support,Support Executive,HOURLY,vikram@codenova.com,965432198
 101,Sanjana,Cloud,Tester,FULL_TIME,sanjana@gmail.com,9876543245,FULL_TIME,50000.00,0.00,0.00,22,20,2
 102,Rahul,Development,Developer,HOURLY,rahul@gamil.com,8765463728,HOURLY,0.00,500.00,160.00,22,21,1
 EMP500,Raj Singh,IT,Software Engineer,FULL_TIME,raj@example.com,9876543210,FULL_TIME,50000.00,0.00,0.00,22,20,2
+EMP100,Ananya Rao,IT,Software Engineer,FULL_TIME,ananya@gamil.com,8765843928,FULL_TIME,60000.00,0.00,0.00,24,23,1
+EMP102,Rahul Sharma,Development,Java Developer,HOURLY,rahul@gmail.com,9874563782,HOURLY,0.00,500.00,160.00,24,22,2
+EMP999,Sanjay,IT,Developer,FULL_TIME,sanjay@gmail.com,7658493234,FULL_TIME,50000.00,0.00,0.00,30,28,2
+EMP888,Ram,Cloud,Devops,FULL_TIME,ram@gmail.com,9536478291,FULL_TIME,30000.00,0.00,0.00,28,26,1
