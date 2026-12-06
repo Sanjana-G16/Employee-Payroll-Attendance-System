@@ -1,0 +1,14 @@
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Build outputs
+out/
+bin/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+input.txt
