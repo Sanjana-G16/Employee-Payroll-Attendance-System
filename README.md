@@ -1,4 +1,4 @@
-# CodeNova Java Programming Internship — Employee Payroll & Attendance System
+# Employee Payroll & Attendance Management System
 
 ## Project Description
 This project is a Java-based Employee Payroll and Attendance Management System. It manages employee records, calculates payroll with tax deductions and attendance penalties, and supports CSV-based data persistence. The project demonstrates OOP concepts such as inheritance, encapsulation, and polymorphism along with validation and accurate monetary calculations.
@@ -51,7 +51,7 @@ EmployeePayrollSystem/
 │   └── employees.csv
 ├── .gitignore
 ├── README.md
-└── src/ (compiled output created during build)
+└── out/ (compiled output created during build)
 
 ## Technologies Used
 - Java 17+

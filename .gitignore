@@ -12,3 +12,11 @@ bin/
 .DS_Store
 Thumbs.db
 input.txt
+
+# Compiled Java files
+out/
+*.class
+
+# Temporary test files
+input.txt
+tmpCheckCurrency*
